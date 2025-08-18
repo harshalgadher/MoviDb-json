@@ -1,4 +1,5 @@
-import { Calendar, Clock, Info, Play, Star } from 'lucide-react';
+import { Calendar, Clock, Edit, Info, Play, Star, Trash2 } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const MovieCard = ({ movie, onInfoClick }) => {
     return (

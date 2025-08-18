@@ -2,23 +2,67 @@
 @tailwind components;
 @tailwind utilities;
 
-.main-banner{
-    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../public/LOGIN-BACKGROUND-IMG.jpg');
+.main-banner {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../public/LOGIN-BACKGROUND-IMG.jpg');
     width: 100%;
     min-height: 100vh;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
 }
-body{
+
+body {
     background: #000;
 }
-.radius{
+
+.radius {
     border-radius: 18%;
 }
-.bg-shad{
+
+.bg-shad {
     background-color: rgba(229, 229, 229, 0.523);
 }
-.bg-shad:hover{
+
+.bg-shad:hover {
     background-color: rgba(130, 130, 130, 0.585);
+}
+
+body {
+    position: relative;
+    height: 100%;
+}
+
+body {
+    background: #000;
+    font-family:
+        Helvetica Neue,
+        Helvetica,
+        Arial,
+        sans-serif;
+    font-size: 14px;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
 }

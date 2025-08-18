@@ -7,8 +7,7 @@ import AddMovie from './pages/AddMovie'
 import MovieList from './components/MovieList'
 import 'ckeditor5/ckeditor5.css';
 import AllMovies from './components/AllMovies'
-import Quill from 'quill'
-import { ToastContainer } from 'react-toastify'
+import EditeMovie from './pages/EditeMovie'
 
 
 const App = () => {
@@ -24,6 +23,7 @@ const App = () => {
             <Route path='/addmovie' element={<AddMovie />} />
             <Route path='/movielist' element={<MovieList />} />
             <Route path='/allmovies' element={<AllMovies />} />
+            <Route path='/edit-movie/:id' element={<EditeMovie />} />
           </Routes>
       </BrowserRouter>
     </>
